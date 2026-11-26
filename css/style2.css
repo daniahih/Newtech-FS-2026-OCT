@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: antiquewhite;
+}
+.boxModel {
+  width: 300px;
+  height: 300px;
+  background-color: red;
+  border: 3px solid black;
+  padding: 50px;
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+.boxModel2 {
+  width: 300px;
+  height: 300px;
+  background-color: rgb(44, 147, 87);
+  border: 3px solid black;
+  padding: 50px;
+  box-sizing: border-box;
+  margin-top: -390px;
+}

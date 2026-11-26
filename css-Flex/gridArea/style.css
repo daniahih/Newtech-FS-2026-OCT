@@ -1,0 +1,78 @@
+/* Reset بسيط */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #f4f4f4;
+}
+
+/* الحاوية الأساسية التي سنحوّلها إلى Grid */
+.container {
+  display: grid;
+
+  /* عدد الأعمدة */
+  grid-template-columns: 200px 1fr 1fr;
+
+  /* عدد الصفوف */
+  grid-template-rows: 80px 200px 100px 80px;
+
+  /* المسافة بين العناصر */
+  gap: 15px;
+
+  /* هنا نرسم شكل الترتيب بالأسماء */
+  /* grid-template-areas:
+    "header header header"
+    "sidebar main main"
+    "sidebar extra extra"
+    "footer footer footer"; */
+}
+
+/* كل عنصر نربطه بالاسم الذي كتبناه داخل grid-template-areas */
+
+.header {
+  grid-column: 1/4;
+  background-color: lightcoral;
+  padding: 20px;
+}
+
+.sidebar {
+  grid-column: 1/2;
+  grid-row: 2/4;
+  background-color: lightblue;
+  padding: 20px;
+}
+
+.main {
+  grid-column: 2/4;
+  grid-row: 2/3;
+  background-color: lightgreen;
+  padding: 20px;
+}
+
+.extra {
+  grid-area: extra;
+  background-color: khaki;
+  padding: 20px;
+}
+
+.footer {
+  grid-area: footer;
+  background-color: plum;
+  padding: 20px;
+}
+
+/* فقط لتحسين شكل النص */
+.header,
+.sidebar,
+.main,
+.extra,
+.footer {
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: bold;
+}

@@ -1,0 +1,29 @@
+.container {
+  border: 1px solid black;
+  width: 700px;
+  margin: 0 auto;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+}
+.section1 {
+  height: 100px;
+  width: 200px;
+  background-color: rgb(122, 71, 218);
+  border: 1px solid black;
+}
+.section2 {
+  width: 200px;
+  height: 100px;
+  background-color: red;
+  border: 1px solid black;
+}
+
+.section3 {
+  height: 100px;
+  width: 200px;
+  background-color: aqua;
+  border: 1px solid black;
+}

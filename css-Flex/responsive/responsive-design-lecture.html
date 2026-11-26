@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Tell mobile browsers to use the device width as the page width. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A beginner-friendly lesson about responsive web design with HTML and CSS examples."
+    />
+    <title>Responsive Web Design | Lecture</title>
+    <!-- Keep the stylesheet in the same folder as this HTML file. -->
+    <link rel="stylesheet" href="responsive-design-lecture.css" />
+  </head>
+  <body>
+    <!-- Header: the brand and navigation remain usable at every screen size. -->
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Wander home"
+        >Wander<span>ly</span></a
+      >
+      <nav aria-label="Main navigation">
+        <a href="#destinations">Destinations</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#lesson">Lesson notes</a>
+      </nav>
+      <a class="header-button" href="#destinations">Plan a trip</a>
+    </header>
+
+    <main id="home">
+      <!-- Hero section: the text and image stack on narrow screens, then sit side by side. -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Responsive design in practice</p>
+          <h1 id="hero-title">Good journeys start with a flexible plan.</h1>
+          <p class="hero-description">
+            Explore a travel planner that rearranges its content to feel natural
+            on phones, tablets, and desktop screens.
+          </p>
+          <a class="primary-button" href="#destinations"
+            >Explore destinations</a
+          >
+        </div>
+        <div
+          class="hero-art"
+          role="img"
+          aria-label="Illustration of mountains, a sun, and a lake"
+        >
+          <span class="sun" aria-hidden="true"></span>
+          <span class="mountain mountain-back" aria-hidden="true"></span>
+          <span class="mountain mountain-front" aria-hidden="true"></span>
+          <span class="lake" aria-hidden="true"></span>
+          <span class="art-label">Take the scenic route</span>
+        </div>
+      </section>
+
+      <!-- Destination cards: CSS Grid changes the number of columns at breakpoints. -->
+      <section
+        class="destinations section-wrap"
+        id="destinations"
+        aria-labelledby="destinations-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Find your next favorite place</p>
+            <h2 id="destinations-title">Popular destinations</h2>
+          </div>
+          <a class="text-link" href="#how-it-works">See how planning works →</a>
+        </div>
+
+        <div class="destination-grid">
+          <article class="destination-card">
+            <div
+              class="destination-image image-rome"
+              role="img"
+              aria-label="Warm terracotta-colored illustration representing Rome"
+            >
+              <span>RM</span>
+            </div>
+            <div class="card-content">
+              <div class="card-title-row">
+                <h3>Rome, Italy</h3>
+                <span class="rating">★ 4.9</span>
+              </div>
+              <p>History, piazzas, and a very good plate of pasta.</p>
+              <a href="#how-it-works" aria-label="Plan a trip to Rome"
+                >Explore Rome <span aria-hidden="true">→</span></a
+              >
+            </div>
+          </article>
+
+          <article class="destination-card">
+            <div
+              class="destination-image image-kyoto"
+              role="img"
+              aria-label="Soft green illustration representing Kyoto"
+            >
+              <span>KY</span>
+            </div>
+            <div class="card-content">
+              <div class="card-title-row">
+                <h3>Kyoto, Japan</h3>
+                <span class="rating">★ 4.8</span>
+              </div>
+              <p>Quiet gardens, colorful streets, and local flavors.</p>
+              <a href="#how-it-works" aria-label="Plan a trip to Kyoto"
+                >Explore Kyoto <span aria-hidden="true">→</span></a
+              >
+            </div>
+          </article>
+
+          <article class="destination-card">
+            <div
+              class="destination-image image-lisbon"
+              role="img"
+              aria-label="Bright blue illustration representing Lisbon"
+            >
+              <span>LB</span>
+            </div>
+            <div class="card-content">
+              <div class="card-title-row">
+                <h3>Lisbon, Portugal</h3>
+                <span class="rating">★ 4.7</span>
+              </div>
+              <p>Ocean air, tiled streets, and sunset viewpoints.</p>
+              <a href="#how-it-works" aria-label="Plan a trip to Lisbon"
+                >Explore Lisbon <span aria-hidden="true">→</span></a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="steps section-wrap"
+        id="how-it-works"
+        aria-labelledby="steps-title"
+      >
+        <p class="eyebrow">Simple planning</p>
+        <h2 id="steps-title">A trip that fits your life</h2>
+        <div class="steps-grid">
+          <article>
+            <span class="step-number">01</span>
+            <h3>Choose a place</h3>
+            <p>Browse ideas and pick the destination that makes you curious.</p>
+          </article>
+          <article>
+            <span class="step-number">02</span>
+            <h3>Build your days</h3>
+            <p>
+              Collect flights, stays, and activities in one simple itinerary.
+            </p>
+          </article>
+          <article>
+            <span class="step-number">03</span>
+            <h3>Go explore</h3>
+            <p>Keep your plan handy and enjoy the moments in between.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Lecture handout: this section helps the instructor teach the example. -->
+      <section
+        class="lesson section-wrap"
+        id="lesson"
+        aria-labelledby="lesson-title"
+      >
+        <p class="eyebrow">Instructor notes</p>
+        <h2 id="lesson-title">Responsive Web Design</h2>
+        <p class="lesson-intro">
+          Responsive design means building a page that adapts its layout and
+          content to the space available, so it remains readable and usable
+          across screen sizes.
+        </p>
+
+        <div class="lesson-grid">
+          <article class="lesson-card">
+            <h3>Learning goals</h3>
+            <ul>
+              <li>
+                Explain why websites must adapt to different screen sizes.
+              </li>
+              <li>Use the viewport meta tag and flexible CSS sizing.</li>
+              <li>Write mobile-first media queries.</li>
+              <li>Build a card layout that changes columns with CSS Grid.</li>
+            </ul>
+          </article>
+
+          <article class="lesson-card">
+            <h3>Suggested 60-minute flow</h3>
+            <ol>
+              <li>
+                <strong>5 min:</strong> Show the same page on a phone and a wide
+                screen.
+              </li>
+              <li>
+                <strong>10 min:</strong> Introduce viewport, flexible layouts,
+                and the mobile-first idea.
+              </li>
+              <li>
+                <strong>20 min:</strong> Code the destination cards and media
+                queries together.
+              </li>
+              <li>
+                <strong>15 min:</strong> Let students resize the browser and fix
+                layout problems.
+              </li>
+              <li>
+                <strong>10 min:</strong> Review common mistakes and ask a quick
+                exit question.
+              </li>
+            </ol>
+          </article>
+
+          <article class="lesson-card lesson-wide">
+            <h3>How to teach the code</h3>
+            <ol>
+              <li>
+                Start with a narrow browser window. Ask: “Can you read and use
+                every part?”
+              </li>
+              <li>
+                Point to the viewport meta tag in the HTML. Explain that it
+                makes the layout use the real device width.
+              </li>
+              <li>
+                In the CSS, find the base styles first. They are designed for a
+                small screen, with one card per row.
+              </li>
+              <li>
+                Resize the browser until the cards have enough room. Add a media
+                query to create two columns, then a wider layout with three.
+              </li>
+              <li>
+                Have students inspect the page at several widths, not only at
+                the named breakpoints.
+              </li>
+            </ol>
+          </article>
+
+          <article class="lesson-card lesson-wide">
+            <h3>Key ideas to explain</h3>
+            <ul>
+              <li>
+                <strong>Mobile-first:</strong> Write the simplest small-screen
+                layout first; use <code>min-width</code> media queries to add
+                roomier layouts.
+              </li>
+              <li>
+                <strong>Breakpoint:</strong> A width where the layout needs to
+                change. Choose it when the content looks cramped, not because a
+                device has a particular name.
+              </li>
+              <li>
+                <strong>Fluid sizing:</strong> Use percentages,
+                <code>min()</code>, <code>max()</code>, or
+                <code>clamp()</code> where they help content grow smoothly.
+              </li>
+              <li>
+                <strong>Responsive images:</strong> Prevent images from
+                exceeding their container with <code>max-width: 100%</code> and
+                <code>height: auto</code>.
+              </li>
+              <li>
+                <strong>Usability:</strong> Keep text readable, controls easy to
+                tap, and navigation available without horizontal scrolling.
+              </li>
+            </ul>
+          </article>
+
+          <article class="lesson-card">
+            <h3>Common mistakes</h3>
+            <ul>
+              <li>Forgetting the viewport meta tag.</li>
+              <li>Using fixed widths that overflow a phone screen.</li>
+              <li>
+                Adding breakpoints for specific devices instead of the content.
+              </li>
+              <li>Testing only one phone-sized width and one desktop width.</li>
+              <li>Hiding important content just to make the page fit.</li>
+            </ul>
+          </article>
+
+          <article class="lesson-card">
+            <h3>Check understanding</h3>
+            <ol>
+              <li>What does the viewport meta tag do?</li>
+              <li>Why does this example start with one column?</li>
+              <li>When should we add a breakpoint?</li>
+              <li>How would you stop an image from overflowing its card?</li>
+            </ol>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Wanderly — plan less, experience more.</p>
+      <a href="#home">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
